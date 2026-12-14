@@ -15,6 +15,11 @@ Sammlung eigener Skripte, Helfer und Automatisierungen für wiederkehrende
 Aufgaben. Zweck, Voraussetzungen und unterstützte Umgebung werden je Skript
 oder Komponente beschrieben.
 
+Der [pi4-kali-guacamole-builder](https://github.com/p-keminer/pi4-kali-guacamole-builder)
+bindet ausgewählte Komponenten dieser Sammlung in festgelegten Versionen in
+seine Images ein. Automations ist ein eigenständiges Repository und kann auch
+für andere Umgebungen genutzt und erweitert werden.
+
 <div align="center">
 
 [![Struktur](https://img.shields.io/badge/Struktur-24292f?style=for-the-badge)](#de-struktur)
@@ -111,7 +116,6 @@ deutsche und englische TXT-Dateien vor. Einzelne Schaltbefehle und geschützte
 Statusabfragen benötigen `sudo`. Ausführliche Betriebsbeispiele stehen in den
 oben verlinkten Komponenten-READMEs.
 
-
 <a id="de-tests"></a>
 
 ## Tests und CI
@@ -126,7 +130,10 @@ Commit-SHA in `BUILDER_REF`. Ohne ihn bleiben diese Integrationsgruppen
 ausgelassen. Für neue Skriptarten werden Prüfungen passend zu deren Umgebung
 ergänzt. CI-Erfolg ersetzt keinen erforderlichen Geräte- oder Praxistest.
 
+## Lizenz
 
+Die eigenen Inhalte dieses Repositories stehen unter der [MIT-Lizenz](LICENSE).
+Für externe Abhängigkeiten gelten deren jeweilige Lizenzen.
 
 <div align="center">
 
@@ -143,6 +150,11 @@ ergänzt. CI-Erfolg ersetzt keinen erforderlichen Geräte- oder Praxistest.
 A collection of my own scripts, helpers and automations for recurring tasks.
 Each script or component documents its purpose, requirements and supported
 environment.
+
+The [pi4-kali-guacamole-builder](https://github.com/p-keminer/pi4-kali-guacamole-builder)
+includes selected components from this collection in its images at pinned
+versions. Automations is a standalone repository that can be used and extended
+for other environments as well.
 
 <div align="center">
 
@@ -174,7 +186,6 @@ environment.
 Each new automation should document its purpose, supported environment,
 requirements and understandable example commands. Appropriate tests and
 clear descriptions of possible changes support further development.
-
 
 <a id="en-contents"></a>
 
@@ -253,6 +264,10 @@ Optional image-builder contract checks require a pinned commit SHA in
 types of scripts are added according to their environment. Passing CI does
 not replace necessary device or practical testing.
 
+## License
+
+This repository's original content is available under the [MIT license](LICENSE).
+External dependencies are governed by their respective licenses.
 
 <div align="center">
 
